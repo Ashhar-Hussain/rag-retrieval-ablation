@@ -1,5 +1,7 @@
 # How much does retrieval matter for a small local LLM? A RAG ablation on SQuAD
 
+![Project overview: retrieval recall and answer quality with a local LLM](assets/cover.png)
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ashhar-Hussain/rag-retrieval-ablation/blob/main/rag_retrieval_ablation.ipynb)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB) ![sentence-transformers](https://img.shields.io/badge/sentence--transformers-3-FF6F00) ![LLM](https://img.shields.io/badge/LLM-Qwen2.5--0.5B-6E40C9) ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 
